@@ -146,3 +146,18 @@ This application provides machine learning-based estimates for educational and d
 **Name:** Jaspreet Singh
 **Project:** MediBuddy Capstone Project  
 **Domain:** Machine Learning and Data Science
+<<<<<<< HEAD
+=======
+
+
+## Application Screenshots
+
+### 1. Home Page
+![MediBuddy Home Page](screenshots/home.png)
+
+### 2. Insurance Prediction Form
+![Prediction Form](screenshots/prediction_form.png)
+
+### 3. Prediction Result
+![Prediction Result](screenshots/prediction_result.png)
+>>>>>>> f937300 (Add application screenshots and improve README)
