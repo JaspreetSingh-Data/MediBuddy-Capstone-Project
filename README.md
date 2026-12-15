@@ -148,7 +148,6 @@ This application provides machine learning-based estimates for educational and d
 **Domain:** Machine Learning and Data Science
 
 
-<<<<<<< HEAD =======
 
 
 ## Application Screenshots
